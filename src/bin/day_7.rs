@@ -211,7 +211,7 @@ fn parse_equations() -> Vec<Equation> {
 }
 
 fn part1() {
-    let input = fs::read_to_string("./day7_7.txt").expect("Cannot open day 7");
+    let input = fs::read_to_string("./input/day7_7.txt").expect("Cannot open day 7");
 
     let mut rules: HashMap<String, Rule> = HashMap::new();
 
