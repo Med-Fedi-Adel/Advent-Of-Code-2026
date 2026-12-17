@@ -109,7 +109,7 @@ fn reachable_sum_part2(buttons: &[Command]) -> i64 {
 }
 
 fn main() {
-    let file = File::open("./day5_5.txt").expect("Cannot open day5");
+    let file = File::open("./input/day5_5.txt").expect("Cannot open day5");
     let mut reader = BufReader::new(file);
 
     let mut commands = String::new();

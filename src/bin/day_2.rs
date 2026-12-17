@@ -1,7 +1,7 @@
 use std::{collections::HashMap, fs};
 
 fn main() {
-    let program = fs::read_to_string("./day2_2.txt")
+    let program = fs::read_to_string("./input/day2_2.txt")
         .expect("no program")
         .trim()
         .to_string();

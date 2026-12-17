@@ -150,7 +150,7 @@ fn find_transform(refs: &[(i64, i64, i64, i64); 3]) -> (bool, i64, i64, i64, i64
 }
 
 fn main() {
-    let file = File::open("./day6_6.txt").expect("Cannot open day6 input");
+    let file = File::open("./input/day6_6.txt").expect("Cannot open day6 input");
     let reader = BufReader::new(file);
 
     let lines = reader.lines().map(|line| line.expect("Cannot read line"));

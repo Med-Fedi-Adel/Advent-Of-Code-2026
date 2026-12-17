@@ -5,7 +5,7 @@ use std::{
 };
 
 fn main() {
-    let input = fs::read_to_string("./day10_10.txt").expect("Cannot open day 10");
+    let input = fs::read_to_string("./input/day10_10.txt").expect("Cannot open day 10");
 
     let mut part1 = 0usize;
     let mut part2 = 1i64;

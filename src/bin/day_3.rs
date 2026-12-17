@@ -5,7 +5,7 @@ use std::{
 };
 
 fn main() {
-    let file = File::open("./day3_3.txt").expect("Cannot open day3");
+    let file = File::open("./input/day3_3.txt").expect("Cannot open day3");
     let reader = BufReader::new(file);
 
     let mut grid: Vec<Vec<u8>> = Vec::new();

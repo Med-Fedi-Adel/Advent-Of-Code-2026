@@ -206,7 +206,7 @@ fn bfs(port: usize, i: usize, j: usize, mundane: &Vec<Vec<u8>>, distances: &mut 
 }
 
 fn parse() -> HashMap<u8, Diagram> {
-    let input = fs::read_to_string("./day12_12.txt").expect("Cannot open day 12");
+    let input = fs::read_to_string("./input/day12_12.txt").expect("Cannot open day 12");
 
     let mut lines = input.lines();
 

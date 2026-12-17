@@ -172,7 +172,7 @@ fn coeff(equation: &Equation, pivot_name: &str) -> f64 {
 }
 
 fn parse_equations() -> Vec<Equation> {
-    let input = fs::read_to_string("./day7_7.txt").expect("Cannot open day 7");
+    let input = fs::read_to_string("./input/day7_7.txt").expect("Cannot open day 7");
 
     let mut equations = vec![];
 

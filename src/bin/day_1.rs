@@ -5,7 +5,7 @@ use std::{
 };
 
 fn main() -> io::Result<()> {
-    let file = File::open("./day1_1.txt")?;
+    let file = File::open("./input/day1_1.txt")?;
     let reader = BufReader::new(file);
 
     let numbers: Vec<i32> = reader

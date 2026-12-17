@@ -168,7 +168,7 @@ fn count(set: &[(i64, i64)]) -> i64 {
 }
 
 fn part2() {
-    let input = fs::read_to_string("./day11_11.txt").expect("Cannot open day 11");
+    let input = fs::read_to_string("./input/day11_11.txt").expect("Cannot open day 11");
 
     let prog: Vec<Op> = input
         .lines()

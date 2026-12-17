@@ -329,7 +329,7 @@ fn part1() {
 }
 
 fn parse() -> Vec<Vec<u8>> {
-    let input = fs::read_to_string("./day9_9.txt").expect("cannot open day9");
+    let input = fs::read_to_string("./input/day9_9.txt").expect("cannot open day9");
 
     let mut grid = vec![];
 

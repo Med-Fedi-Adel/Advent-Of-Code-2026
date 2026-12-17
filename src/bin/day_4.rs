@@ -4,7 +4,7 @@ use std::{
 };
 
 fn main() {
-    let file = File::open("./day4_4.txt").expect("Cannot open day3");
+    let file = File::open("./input/day4_4.txt").expect("Cannot open day4");
     let reader = BufReader::new(file);
 
     let mut barcodes: Vec<Vec<u8>> = Vec::new();
